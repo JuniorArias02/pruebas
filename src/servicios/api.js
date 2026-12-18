@@ -5,7 +5,11 @@ const URL_BASE = 'https://dkdingenieriassas.com.co:460/api';
  */
 async function peticion(ruta, opciones = {}, token = null) {
   const encabezados = {
+    Accept: 'application/json, text/plain, */*',
+    'Accept-Language': 'es-ES,es;q=0.9',
+    'Cache-Control': 'no-cache',
     'Content-Type': 'application/json',
+    Pragma: 'no-cache',
     ...opciones.headers,
   };
 
