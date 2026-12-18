@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/api/(.*)",
+      "destination": "https://dkdingenieriassas.com.co:460/api/$1"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
